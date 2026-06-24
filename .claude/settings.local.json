@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls \"C:\\\\Program Files \\(x86\\)\\\\Pulse-Eight\\\\USB-CEC Adapter\" 2>/dev/null || echo \"Directory not found\")",
+      "Read(//c/Program Files \\(x86\\)/Pulse-Eight/USB-CEC Adapter/**)"
+    ]
+  }
+}
