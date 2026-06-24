@@ -1,7 +1,7 @@
 # CECRemote
 Basic python "virtual remote" to control a TV over a libCEC enabled adapter
 
-![CEC Virtual Remote](screenshot.png)
+![CEC Virtual Remote](screenshot.PNG)
 
 ---
 
